@@ -65,3 +65,86 @@ This project is designed to be served using **NGINX**.
 3. Open a web browser and navigate to:
 
 http://localhost/adventure/start/index.html 
+
+
+
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+# Aventura UVG – Web Laboratory
+
+ Project Description
+
+This project consists of two main parts:
+
+1. **Interactive Story (Choose Your Own Adventure style)**
+2. **Website Ricing using Stylus (Instagram – iOS 16 Liquid Glass Mode)**
+
+The interactive story follows a university student throughout a normal day,
+where each decision affects the final outcome.
+
+The ricing component customizes Instagram using CSS to create an
+iOS 16 inspired Liquid Glass design.
+
+This project was developed using **only HTML and CSS**, without any JavaScript,
+as required by the laboratory instructions.
+
+---
+
+ Part 1 – Interactive Story
+
+## 🎮 Concept
+
+The story is inspired by classic "Choose Your Own Adventure" games.
+Each HTML page represents a scenario, and every decision leads
+to a different path and ending.
+
+The story includes:
+
+- Breakfast decisions
+- Commute decisions (Waze or traffic)
+- Class behavior (focus or play Terraria)
+- Three different endings:
+  - Good Ending
+  - Neutral Ending
+  - Bad Ending
+
+---
+
+ Design
+
+The design follows a modern dark theme inspired by
+glassmorphism and iOS aesthetics:
+
+- Gradient dark background
+- Glow effects
+- Liquid glass cards
+- Animated hover effects
+- Styled buttons
+- Image elevation effects
+- Smooth fade-in animations
+
+No inline CSS was used.
+All styling is contained inside the `/css` directory.
+
+---
+
+Part 2 – Instagram Ricing (iOS 16 Liquid Glass)
+
+## Theme Concept
+
+Instagram was redesigned using Stylus with:
+
+- Custom wallpaper background
+- Dark overlay with blur
+- Liquid glass post cards
+- Rounded UI elements
+- iOS-style blue glow buttons
+- Story separation capsules
+- Modern glassmorphism layout
+
+The style simulates an **iOS 16 Dark Mode Liquid Glass interface**.
+
+The CSS used in Stylus is also stored inside:

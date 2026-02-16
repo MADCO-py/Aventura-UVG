@@ -1,0 +1,19 @@
+body {
+    background-color: #0d0d0d !important;
+    color: #f00 !important;
+    font-family: "Courier New", monospace !important;
+}
+
+a {
+    color: #f00 !important;
+}
+
+a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 5px #00ff88;
+}
+
+div, section {
+    border-radius: 8px;
+}
+
